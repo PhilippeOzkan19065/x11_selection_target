@@ -1,6 +1,6 @@
 [project]
 name = "x11-selection-target"
-version = "0.1.0"
+version = "0.1.1"
 description = "Converts X11 selection target atom names to and from MIME types."
 requires-python = ">=3.10"
 dependencies = []
